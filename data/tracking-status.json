@@ -55,10 +55,10 @@
       "message": "scores failed for NBA (espn): ESPN NBA 20261124-20261126 failed: 400 Bad Request | scores failed for Soccer (espn): ESPN Soccer 20261122-20261124 failed: 400 Bad Request | 3 game(s) still unresolved >8h after start"
     }
   ],
-  "generated_at": "2026-11-29T03:49:07.202Z",
+  "generated_at": "2026-11-30T04:19:23.511Z",
   "last_evening_results_run": {
-    "at": "2026-11-29T03:49:07.202Z",
-    "et_date": "2026-11-28",
+    "at": "2026-11-30T04:19:23.511Z",
+    "et_date": "2026-11-29",
     "ok": false
   },
   "last_pick_run": {
