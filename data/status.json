@@ -1,13 +1,13 @@
 {
-  "checked_at": "2026-11-06T12:08:33.819Z",
-  "et_date": "2026-11-06",
+  "checked_at": "2026-12-04T05:15:06.139Z",
+  "et_date": "2026-12-04",
   "model_version": "consensus-devig-v1",
   "legs": 25,
   "sports": [
-    "Soccer",
     "NHL",
-    "NBA",
     "UFC",
+    "Soccer",
+    "NBA",
     "NFL"
   ],
   "fetch_failures": [],

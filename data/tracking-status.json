@@ -8,73 +8,72 @@
         "unresolved": 0
       },
       "NBA": {
-        "resolved": 81,
-        "stale": 2,
-        "tracked": 88,
-        "unresolved": 7
+        "resolved": 83,
+        "stale": 0,
+        "tracked": 93,
+        "unresolved": 10
       },
       "NFL": {
         "resolved": 57,
         "stale": 0,
-        "tracked": 57,
-        "unresolved": 0
+        "tracked": 84,
+        "unresolved": 27
       },
       "NHL": {
         "resolved": 51,
         "stale": 0,
-        "tracked": 51,
-        "unresolved": 0
+        "tracked": 58,
+        "unresolved": 7
       },
       "Soccer": {
-        "resolved": 41,
-        "stale": 1,
-        "tracked": 42,
-        "unresolved": 1
+        "resolved": 42,
+        "stale": 0,
+        "tracked": 62,
+        "unresolved": 20
       },
       "UFC": {
         "resolved": 59,
         "stale": 0,
-        "tracked": 86,
-        "unresolved": 27
+        "tracked": 124,
+        "unresolved": 65
       }
     },
     "legs": {
-      "pending": 18,
-      "total": 175
+      "pending": 42,
+      "total": 200
     },
     "overall": {
-      "resolved": 293,
-      "stale": 3,
-      "tracked": 328,
-      "unresolved": 35
+      "resolved": 296,
+      "stale": 0,
+      "tracked": 425,
+      "unresolved": 129
     }
   },
   "data_mode": "live",
-  "errors": [
-    {
-      "message": "scores failed for NBA (espn): ESPN NBA 20261124-20261126 failed: 400 Bad Request | scores failed for Soccer (espn): ESPN Soccer 20261122-20261124 failed: 400 Bad Request | 3 game(s) still unresolved >8h after start"
-    }
-  ],
-  "generated_at": "2026-11-30T04:19:23.511Z",
+  "errors": [],
+  "generated_at": "2026-12-04T05:15:06.723Z",
   "last_evening_results_run": {
     "at": "2026-11-30T04:19:23.511Z",
     "et_date": "2026-11-29",
     "ok": false
   },
   "last_pick_run": {
-    "at": "2026-11-06T12:08:35.077Z",
-    "et_date": "2026-11-06",
+    "at": "2026-12-04T05:15:06.723Z",
+    "et_date": "2026-12-04",
     "legs": 25,
     "new_legs": 25,
     "ok": true,
-    "passed_games": 8
+    "passed_games": 0
   },
   "last_results_run": {
-    "at": "2026-11-22T12:37:06.045Z",
-    "et_date": "2026-11-22",
-    "ok": false
+    "at": "2026-12-04T05:15:04.315Z",
+    "et_date": "2026-12-04",
+    "graded_legs": 1,
+    "ok": true,
+    "quota_remaining": null,
+    "resolved_games": 3
   },
-  "last_successful_pick_run": "2026-11-06T12:08:35.077Z",
-  "last_successful_results_run": "2026-11-07T02:55:29.106Z",
+  "last_successful_pick_run": "2026-12-04T05:15:06.723Z",
+  "last_successful_results_run": "2026-12-04T05:15:04.315Z",
   "schema": 1
 }
