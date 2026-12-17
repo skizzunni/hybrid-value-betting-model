@@ -52,10 +52,10 @@
   "data_mode": "live",
   "errors": [
     {
-      "message": "scores failed for NFL (espn): ESPN NFL 20261207-20261215 failed: 400 Bad Request | scores failed for Soccer (espn): ESPN Soccer 20261211-20261214 failed: 400 Bad Request | 33 game(s) still unresolved >8h after start"
+      "message": "scores failed for NFL (espn): ESPN NFL 20261210-20261215 failed: 400 Bad Request | scores failed for Soccer (espn): ESPN Soccer 20261211-20261214 failed: 400 Bad Request | 33 game(s) still unresolved >8h after start"
     }
   ],
-  "generated_at": "2026-12-17T03:20:22.287Z",
+  "generated_at": "2026-12-17T10:58:42.671Z",
   "last_evening_results_run": {
     "at": "2026-12-17T03:20:22.287Z",
     "et_date": "2026-12-16",
@@ -70,12 +70,9 @@
     "passed_games": 0
   },
   "last_results_run": {
-    "at": "2026-12-04T05:15:04.315Z",
-    "et_date": "2026-12-04",
-    "graded_legs": 1,
-    "ok": true,
-    "quota_remaining": null,
-    "resolved_games": 3
+    "at": "2026-12-17T10:58:42.671Z",
+    "et_date": "2026-12-17",
+    "ok": false
   },
   "last_successful_pick_run": "2026-12-04T05:15:06.723Z",
   "last_successful_results_run": "2026-12-05T04:30:11.831Z",
