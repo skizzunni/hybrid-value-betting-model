@@ -14,10 +14,10 @@
         "unresolved": 5
       },
       "NFL": {
-        "resolved": 71,
-        "stale": 13,
+        "resolved": 72,
+        "stale": 12,
         "tracked": 84,
-        "unresolved": 13
+        "unresolved": 12
       },
       "NHL": {
         "resolved": 58,
@@ -43,22 +43,22 @@
       "total": 200
     },
     "overall": {
-      "resolved": 357,
-      "stale": 33,
+      "resolved": 358,
+      "stale": 32,
       "tracked": 425,
-      "unresolved": 68
+      "unresolved": 67
     }
   },
   "data_mode": "live",
   "errors": [
     {
-      "message": "scores failed for NFL (espn): ESPN NFL 20261210-20261215 failed: 400 Bad Request | scores failed for Soccer (espn): ESPN Soccer 20261211-20261214 failed: 400 Bad Request | 33 game(s) still unresolved >8h after start"
+      "message": "scores failed for NFL (espn): ESPN NFL 20261210-20261215 failed: 400 Bad Request | scores failed for Soccer (espn): ESPN Soccer 20261211-20261214 failed: 400 Bad Request | 32 game(s) still unresolved >8h after start"
     }
   ],
-  "generated_at": "2026-12-17T10:58:42.671Z",
+  "generated_at": "2026-12-18T02:30:07.891Z",
   "last_evening_results_run": {
-    "at": "2026-12-17T03:20:22.287Z",
-    "et_date": "2026-12-16",
+    "at": "2026-12-18T02:30:07.891Z",
+    "et_date": "2026-12-17",
     "ok": false
   },
   "last_pick_run": {
