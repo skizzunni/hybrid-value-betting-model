@@ -55,7 +55,7 @@
       "message": "scores failed for NFL (espn): ESPN NFL 20261212-20261215 failed: 400 Bad Request | scores failed for Soccer (espn): ESPN Soccer 20261211-20261214 failed: 400 Bad Request | 32 game(s) still unresolved >8h after start"
     }
   ],
-  "generated_at": "2026-12-19T02:20:54.856Z",
+  "generated_at": "2026-12-19T10:04:02.173Z",
   "last_evening_results_run": {
     "at": "2026-12-19T02:20:54.856Z",
     "et_date": "2026-12-18",
@@ -70,8 +70,8 @@
     "passed_games": 0
   },
   "last_results_run": {
-    "at": "2026-12-18T10:34:58.651Z",
-    "et_date": "2026-12-18",
+    "at": "2026-12-19T10:04:02.173Z",
+    "et_date": "2026-12-19",
     "ok": false
   },
   "last_successful_pick_run": "2026-12-04T05:15:06.723Z",
