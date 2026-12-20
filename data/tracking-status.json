@@ -26,39 +26,39 @@
         "unresolved": 0
       },
       "Soccer": {
-        "resolved": 53,
-        "stale": 9,
+        "resolved": 57,
+        "stale": 5,
         "tracked": 62,
-        "unresolved": 9
+        "unresolved": 5
       },
       "UFC": {
-        "resolved": 83,
-        "stale": 11,
+        "resolved": 91,
+        "stale": 3,
         "tracked": 124,
-        "unresolved": 41
+        "unresolved": 33
       }
     },
     "legs": {
-      "pending": 22,
+      "pending": 19,
       "total": 200
     },
     "overall": {
-      "resolved": 358,
-      "stale": 32,
+      "resolved": 370,
+      "stale": 20,
       "tracked": 425,
-      "unresolved": 67
+      "unresolved": 55
     }
   },
   "data_mode": "live",
   "errors": [
     {
-      "message": "scores failed for NFL (espn): ESPN NFL 20261212-20261215 failed: 400 Bad Request | scores failed for Soccer (espn): ESPN Soccer 20261211-20261214 failed: 400 Bad Request | 32 game(s) still unresolved >8h after start"
+      "message": "scores failed for NFL (espn): ESPN NFL 20261212-20261215 failed: 400 Bad Request | scores failed for Soccer (espn): ESPN Soccer 20261211-20261214 failed: 400 Bad Request | 20 game(s) still unresolved >8h after start"
     }
   ],
-  "generated_at": "2026-12-19T10:04:02.173Z",
+  "generated_at": "2026-12-20T02:00:01.567Z",
   "last_evening_results_run": {
-    "at": "2026-12-19T02:20:54.856Z",
-    "et_date": "2026-12-18",
+    "at": "2026-12-20T02:00:01.567Z",
+    "et_date": "2026-12-19",
     "ok": false
   },
   "last_pick_run": {
