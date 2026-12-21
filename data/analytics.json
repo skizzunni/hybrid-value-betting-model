@@ -16,11 +16,11 @@
         "unresolved": 5
       },
       "NFL": {
-        "pct_resolved": 0.8571,
-        "resolved": 72,
-        "stale": 12,
+        "pct_resolved": 1,
+        "resolved": 84,
+        "stale": 0,
         "tracked": 84,
-        "unresolved": 12
+        "unresolved": 0
       },
       "NHL": {
         "pct_resolved": 1,
@@ -30,11 +30,11 @@
         "unresolved": 0
       },
       "Soccer": {
-        "pct_resolved": 0.9194,
-        "resolved": 57,
-        "stale": 5,
+        "pct_resolved": 1,
+        "resolved": 62,
+        "stale": 0,
         "tracked": 62,
-        "unresolved": 5
+        "unresolved": 0
       },
       "UFC": {
         "pct_resolved": 0.7581,
@@ -45,11 +45,11 @@
       }
     },
     "overall": {
-      "pct_resolved": 0.8776,
-      "resolved": 373,
-      "stale": 17,
+      "pct_resolved": 0.9176,
+      "resolved": 390,
+      "stale": 0,
       "tracked": 425,
-      "unresolved": 52
+      "unresolved": 35
     }
   },
   "disclaimer": "Tracking measures past performance; it does not guarantee future profit. Parlays are high variance and 25-leg tickets are entertainment.",
@@ -198,18 +198,18 @@
       }
     }
   },
-  "generated_at": "2026-12-20T10:10:06.636Z",
+  "generated_at": "2026-12-21T02:21:06.185Z",
   "min_sample": 50,
   "picks": {
     "clv": {
-      "avg_clv_pct": 16.75,
-      "beat_close_rate": 0.9784,
+      "avg_clv_pct": 16.7,
+      "beat_close_rate": 0.9785,
       "lost_to_close": 3,
-      "n": 185
+      "n": 186
     },
     "hit_rate": 0.3121,
     "legs_graded": 141,
-    "legs_push_or_void": 44,
+    "legs_push_or_void": 45,
     "legs_total": 200,
     "linked_legs_missing_game": 0,
     "lose_conditions": [],
