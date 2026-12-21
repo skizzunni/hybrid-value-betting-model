@@ -10,48 +10,48 @@
       "NBA": {
         "resolved": 88,
         "stale": 0,
-        "tracked": 93,
-        "unresolved": 5
+        "tracked": 103,
+        "unresolved": 15
       },
       "NFL": {
         "resolved": 84,
         "stale": 0,
-        "tracked": 84,
-        "unresolved": 0
+        "tracked": 101,
+        "unresolved": 17
       },
       "NHL": {
         "resolved": 58,
         "stale": 0,
-        "tracked": 58,
-        "unresolved": 0
+        "tracked": 63,
+        "unresolved": 5
       },
       "Soccer": {
         "resolved": 62,
         "stale": 0,
-        "tracked": 62,
-        "unresolved": 0
+        "tracked": 84,
+        "unresolved": 22
       },
       "UFC": {
         "resolved": 94,
         "stale": 0,
-        "tracked": 124,
-        "unresolved": 30
+        "tracked": 132,
+        "unresolved": 38
       }
     },
     "legs": {
-      "pending": 14,
-      "total": 200
+      "pending": 39,
+      "total": 225
     },
     "overall": {
       "resolved": 390,
       "stale": 0,
-      "tracked": 425,
-      "unresolved": 35
+      "tracked": 487,
+      "unresolved": 97
     }
   },
   "data_mode": "live",
   "errors": [],
-  "generated_at": "2026-12-21T02:21:06.185Z",
+  "generated_at": "2026-12-21T11:51:50.037Z",
   "last_evening_results_run": {
     "at": "2026-12-21T02:21:06.185Z",
     "et_date": "2026-12-20",
@@ -61,19 +61,22 @@
     "resolved_games": 17
   },
   "last_pick_run": {
-    "at": "2026-12-04T05:15:06.723Z",
-    "et_date": "2026-12-04",
+    "at": "2026-12-21T11:51:50.037Z",
+    "et_date": "2026-12-21",
     "legs": 25,
     "new_legs": 25,
     "ok": true,
-    "passed_games": 0
+    "passed_games": 4
   },
   "last_results_run": {
-    "at": "2026-12-20T10:10:06.636Z",
-    "et_date": "2026-12-20",
-    "ok": false
+    "at": "2026-12-21T11:51:45.813Z",
+    "et_date": "2026-12-21",
+    "graded_legs": 0,
+    "ok": true,
+    "quota_remaining": null,
+    "resolved_games": 0
   },
-  "last_successful_pick_run": "2026-12-04T05:15:06.723Z",
-  "last_successful_results_run": "2026-12-21T02:21:06.185Z",
+  "last_successful_pick_run": "2026-12-21T11:51:50.037Z",
+  "last_successful_results_run": "2026-12-21T11:51:45.813Z",
   "schema": 1
 }

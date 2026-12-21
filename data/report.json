@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-04T05:15:05.720Z",
+  "generated_at": "2026-12-21T11:51:47.817Z",
   "min_segment_sample": 50,
-  "total_picks": 175,
+  "total_picks": 200,
   "graded": 58,
-  "pending": 117,
+  "pending": 142,
   "overall": {
     "key": "sport:ALL",
     "n": 58,
