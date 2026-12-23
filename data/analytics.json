@@ -9,11 +9,11 @@
         "unresolved": 0
       },
       "NBA": {
-        "pct_resolved": 0.9515,
-        "resolved": 98,
+        "pct_resolved": 0.934,
+        "resolved": 99,
         "stale": 0,
-        "tracked": 103,
-        "unresolved": 5
+        "tracked": 106,
+        "unresolved": 7
       },
       "NFL": {
         "pct_resolved": 0.8416,
@@ -23,11 +23,11 @@
         "unresolved": 16
       },
       "NHL": {
-        "pct_resolved": 1,
-        "resolved": 63,
+        "pct_resolved": 0.9324,
+        "resolved": 69,
         "stale": 0,
-        "tracked": 63,
-        "unresolved": 0
+        "tracked": 74,
+        "unresolved": 5
       },
       "Soccer": {
         "pct_resolved": 0.75,
@@ -45,29 +45,29 @@
       }
     },
     "overall": {
-      "pct_resolved": 0.8357,
-      "resolved": 407,
+      "pct_resolved": 0.8263,
+      "resolved": 414,
       "stale": 0,
-      "tracked": 487,
-      "unresolved": 80
+      "tracked": 501,
+      "unresolved": 87
     }
   },
   "disclaimer": "Tracking measures past performance; it does not guarantee future profit. Parlays are high variance and 25-leg tickets are entertainment.",
   "games": {
     "favorite_vs_underdog": {
       "draws": 11,
-      "favorite_win_rate": 0.6214,
-      "favorite_wins": 151,
-      "n": 243,
-      "underdog_wins": 81
+      "favorite_win_rate": 0.616,
+      "favorite_wins": 154,
+      "n": 250,
+      "underdog_wins": 85
     },
-    "games_resolved": 244,
+    "games_resolved": 251,
     "home_away": {
-      "away_wins": 107,
+      "away_wins": 109,
       "draws": 11,
-      "home_win_rate": 0.5164,
-      "home_wins": 126,
-      "n": 244
+      "home_win_rate": 0.5219,
+      "home_wins": 131,
+      "n": 251
     },
     "market_calibration": {
       "0-10%": {
@@ -76,29 +76,29 @@
         "n": 15
       },
       "10-20%": {
-        "actual": 0.0659,
-        "market_prob": 0.177,
-        "n": 91
-      },
-      "20-30%": {
-        "actual": 0.3021,
-        "market_prob": 0.2545,
-        "n": 96
-      },
-      "30-40%": {
-        "actual": 0.3711,
-        "market_prob": 0.3539,
+        "actual": 0.0619,
+        "market_prob": 0.1777,
         "n": 97
       },
-      "40-50%": {
-        "actual": 0.4608,
-        "market_prob": 0.4466,
+      "20-30%": {
+        "actual": 0.3093,
+        "market_prob": 0.2546,
+        "n": 97
+      },
+      "30-40%": {
+        "actual": 0.3824,
+        "market_prob": 0.354,
         "n": 102
       },
+      "40-50%": {
+        "actual": 0.4537,
+        "market_prob": 0.4474,
+        "n": 108
+      },
       "50-60%": {
-        "actual": 0.5333,
-        "market_prob": 0.5474,
-        "n": 75
+        "actual": 0.5325,
+        "market_prob": 0.547,
+        "n": 77
       },
       "60-70%": {
         "actual": 0.65,
@@ -123,14 +123,14 @@
     },
     "price_buckets": {
       "dog (+150 to +299)": {
-        "hit_rate": 0.2857,
-        "n": 119,
-        "roi": -0.103
+        "hit_rate": 0.2917,
+        "n": 120,
+        "roi": -0.0855
       },
       "fav (-299 to -150)": {
-        "hit_rate": 0.6542,
-        "n": 107,
-        "roi": -0.0191
+        "hit_rate": 0.6396,
+        "n": 111,
+        "roi": -0.0395
       },
       "heavy fav (<= -300)": {
         "hit_rate": 0.8,
@@ -138,19 +138,19 @@
         "roi": -0.0373
       },
       "long shot (>= +300)": {
-        "hit_rate": 0.1212,
-        "n": 132,
-        "roi": -0.1875
+        "hit_rate": 0.1159,
+        "n": 138,
+        "roi": -0.2228
       },
       "slight dog (+100 to +149)": {
-        "hit_rate": 0.3804,
-        "n": 92,
-        "roi": -0.1571
+        "hit_rate": 0.3854,
+        "n": 96,
+        "roi": -0.1419
       },
       "slight fav (-149 to -101)": {
-        "hit_rate": 0.5326,
-        "n": 92,
-        "roi": -0.0304
+        "hit_rate": 0.5361,
+        "n": 97,
+        "roi": -0.0213
       }
     },
     "totals_over_under": {
@@ -162,11 +162,11 @@
         "under": 1
       },
       "NBA": {
-        "n": 78,
+        "n": 79,
         "over": 30,
-        "over_rate": 0.3846,
+        "over_rate": 0.3797,
         "push": 0,
-        "under": 48
+        "under": 49
       },
       "NFL": {
         "n": 56,
@@ -176,11 +176,11 @@
         "under": 28
       },
       "NHL": {
-        "n": 60,
-        "over": 35,
-        "over_rate": 0.6034,
+        "n": 66,
+        "over": 39,
+        "over_rate": 0.6094,
         "push": 2,
-        "under": 23
+        "under": 25
       },
       "Soccer": {
         "n": 33,
@@ -198,47 +198,47 @@
       }
     }
   },
-  "generated_at": "2026-12-22T11:39:11.459Z",
+  "generated_at": "2026-12-23T03:24:39.250Z",
   "min_sample": 50,
   "picks": {
     "clv": {
-      "avg_clv_pct": 16.75,
-      "beat_close_rate": 0.9799,
+      "avg_clv_pct": 17.15,
+      "beat_close_rate": 0.9805,
       "lost_to_close": 3,
-      "n": 199
+      "n": 205
     },
-    "hit_rate": 0.3312,
-    "legs_graded": 154,
+    "hit_rate": 0.3375,
+    "legs_graded": 160,
     "legs_push_or_void": 45,
-    "legs_total": 225,
+    "legs_total": 250,
     "linked_legs_missing_game": 0,
     "lose_conditions": [],
     "model_vs_market": {
-      "market_brier": 0.1892,
-      "model_brier": 0.1832,
-      "n": 154
+      "market_brier": 0.1937,
+      "model_brier": 0.1876,
+      "n": 160
     },
     "passed_games": {
       "not_selected": {
-        "favorite_won": 35,
-        "games": 50,
+        "favorite_won": 36,
+        "games": 51,
         "other": 0,
         "underdog_won": 15
       }
     },
-    "roi": 0.0525,
+    "roi": 0.0693,
     "segments": [
       {
-        "break_even": 0.3998,
+        "break_even": 0.4004,
         "dimension": "sport",
         "flag": "win_condition",
-        "hit_rate": 0.5926,
-        "n": 54,
-        "roi": 0.5029,
+        "hit_rate": 0.5833,
+        "n": 60,
+        "roi": 0.5026,
         "value": "NHL",
-        "wilson_lower": 0.4597,
-        "wilson_upper": 0.7132,
-        "wins": 32
+        "wilson_lower": 0.4573,
+        "wilson_upper": 0.6994,
+        "wins": 35
       },
       {
         "break_even": 0.2452,
@@ -289,28 +289,28 @@
         "wins": 1
       },
       {
-        "break_even": 0.2926,
+        "break_even": 0.2969,
         "dimension": "market",
         "flag": "inconclusive",
-        "hit_rate": 0.3312,
-        "n": 154,
-        "roi": 0.0525,
+        "hit_rate": 0.3375,
+        "n": 160,
+        "roi": 0.0693,
         "value": "moneyline",
-        "wilson_lower": 0.2617,
-        "wilson_upper": 0.4088,
-        "wins": 51
+        "wilson_lower": 0.2688,
+        "wilson_upper": 0.4138,
+        "wins": 54
       },
       {
-        "break_even": 0.266,
+        "break_even": 0.2718,
         "dimension": "side",
         "flag": "inconclusive",
-        "hit_rate": 0.3071,
-        "n": 140,
-        "roi": 0.0576,
+        "hit_rate": 0.3151,
+        "n": 146,
+        "roi": 0.0758,
         "value": "underdog",
-        "wilson_lower": 0.2367,
-        "wilson_upper": 0.3879,
-        "wins": 43
+        "wilson_lower": 0.2453,
+        "wilson_upper": 0.3943,
+        "wins": 46
       },
       {
         "break_even": 0.5589,
@@ -325,40 +325,40 @@
         "wins": 8
       },
       {
-        "break_even": 0.324,
+        "break_even": 0.326,
         "dimension": "price_bucket",
-        "flag": "inconclusive",
-        "hit_rate": 0.4464,
-        "n": 56,
-        "roi": 0.3609,
+        "flag": "win_condition",
+        "hit_rate": 0.4483,
+        "n": 58,
+        "roi": 0.3584,
         "value": "dog (+150 to +299)",
-        "wilson_lower": 0.3239,
-        "wilson_upper": 0.5759,
-        "wins": 25
+        "wilson_lower": 0.3275,
+        "wilson_upper": 0.5755,
+        "wins": 26
       },
       {
-        "break_even": 0.4589,
+        "break_even": 0.4626,
         "dimension": "price_bucket",
         "flag": "insufficient_sample",
-        "hit_rate": 0.6429,
-        "n": 14,
-        "roi": 0.3714,
+        "hit_rate": 0.5882,
+        "n": 17,
+        "roi": 0.2541,
         "value": "slight dog (+100 to +149)",
-        "wilson_lower": 0.3876,
-        "wilson_upper": 0.8366,
-        "wins": 9
+        "wilson_lower": 0.3601,
+        "wilson_upper": 0.7839,
+        "wins": 10
       },
       {
-        "break_even": 0.181,
+        "break_even": 0.1817,
         "dimension": "price_bucket",
         "flag": "inconclusive",
-        "hit_rate": 0.1286,
-        "n": 70,
-        "roi": -0.2479,
+        "hit_rate": 0.1408,
+        "n": 71,
+        "roi": -0.1979,
         "value": "long shot (>= +300)",
-        "wilson_lower": 0.0691,
-        "wilson_upper": 0.2266,
-        "wins": 9
+        "wilson_lower": 0.0783,
+        "wilson_upper": 0.2402,
+        "wins": 10
       },
       {
         "break_even": 0.6163,
@@ -387,16 +387,28 @@
     ],
     "win_conditions": [
       {
-        "break_even": 0.3998,
+        "break_even": 0.4004,
         "dimension": "sport",
         "flag": "win_condition",
-        "hit_rate": 0.5926,
-        "n": 54,
-        "roi": 0.5029,
+        "hit_rate": 0.5833,
+        "n": 60,
+        "roi": 0.5026,
         "value": "NHL",
-        "wilson_lower": 0.4597,
-        "wilson_upper": 0.7132,
-        "wins": 32
+        "wilson_lower": 0.4573,
+        "wilson_upper": 0.6994,
+        "wins": 35
+      },
+      {
+        "break_even": 0.326,
+        "dimension": "price_bucket",
+        "flag": "win_condition",
+        "hit_rate": 0.4483,
+        "n": 58,
+        "roi": 0.3584,
+        "value": "dog (+150 to +299)",
+        "wilson_lower": 0.3275,
+        "wilson_upper": 0.5755,
+        "wins": 26
       }
     ]
   },
