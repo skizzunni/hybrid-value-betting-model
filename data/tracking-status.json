@@ -8,10 +8,10 @@
         "unresolved": 0
       },
       "NBA": {
-        "resolved": 101,
+        "resolved": 110,
         "stale": 0,
         "tracked": 121,
-        "unresolved": 20
+        "unresolved": 11
       },
       "NFL": {
         "resolved": 85,
@@ -39,26 +39,26 @@
       }
     },
     "legs": {
-      "pending": 66,
+      "pending": 65,
       "total": 275
     },
     "overall": {
-      "resolved": 421,
+      "resolved": 430,
       "stale": 0,
       "tracked": 543,
-      "unresolved": 122
+      "unresolved": 113
     }
   },
   "data_mode": "live",
   "errors": [],
-  "generated_at": "2026-12-23T11:30:27.415Z",
+  "generated_at": "2026-12-24T03:28:50.215Z",
   "last_evening_results_run": {
-    "at": "2026-12-23T03:24:39.250Z",
-    "et_date": "2026-12-22",
-    "graded_legs": 6,
+    "at": "2026-12-24T03:28:50.215Z",
+    "et_date": "2026-12-23",
+    "graded_legs": 1,
     "ok": true,
-    "quota_remaining": 308,
-    "resolved_games": 7
+    "quota_remaining": 252,
+    "resolved_games": 9
   },
   "last_pick_run": {
     "at": "2026-12-23T11:30:27.415Z",
@@ -77,6 +77,6 @@
     "resolved_games": 7
   },
   "last_successful_pick_run": "2026-12-23T11:30:27.415Z",
-  "last_successful_results_run": "2026-12-23T11:30:23.372Z",
+  "last_successful_results_run": "2026-12-24T03:28:50.215Z",
   "schema": 1
 }
