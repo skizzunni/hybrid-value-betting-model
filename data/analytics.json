@@ -16,11 +16,11 @@
         "unresolved": 5
       },
       "NFL": {
-        "pct_resolved": 0.7265,
-        "resolved": 85,
+        "pct_resolved": 0.735,
+        "resolved": 86,
         "stale": 0,
         "tracked": 117,
-        "unresolved": 32
+        "unresolved": 31
       },
       "NHL": {
         "pct_resolved": 0.8706,
@@ -45,29 +45,29 @@
       }
     },
     "overall": {
-      "pct_resolved": 0.8029,
-      "resolved": 436,
+      "pct_resolved": 0.8048,
+      "resolved": 437,
       "stale": 0,
       "tracked": 543,
-      "unresolved": 107
+      "unresolved": 106
     }
   },
   "disclaimer": "Tracking measures past performance; it does not guarantee future profit. Parlays are high variance and 25-leg tickets are entertainment.",
   "games": {
     "favorite_vs_underdog": {
       "draws": 11,
-      "favorite_win_rate": 0.6029,
-      "favorite_wins": 164,
-      "n": 272,
+      "favorite_win_rate": 0.6044,
+      "favorite_wins": 165,
+      "n": 273,
       "underdog_wins": 97
     },
-    "games_resolved": 273,
+    "games_resolved": 274,
     "home_away": {
-      "away_wins": 125,
+      "away_wins": 126,
       "draws": 11,
-      "home_win_rate": 0.5018,
+      "home_win_rate": 0.5,
       "home_wins": 137,
-      "n": 273
+      "n": 274
     },
     "market_calibration": {
       "0-10%": {
@@ -81,9 +81,9 @@
         "n": 103
       },
       "20-30%": {
-        "actual": 0.3173,
+        "actual": 0.3143,
         "market_prob": 0.2549,
-        "n": 104
+        "n": 105
       },
       "30-40%": {
         "actual": 0.3909,
@@ -106,9 +106,9 @@
         "n": 65
       },
       "70-80%": {
-        "actual": 0.7436,
-        "market_prob": 0.742,
-        "n": 39
+        "actual": 0.75,
+        "market_prob": 0.7421,
+        "n": 40
       },
       "80-90%": {
         "actual": 0.9048,
@@ -123,9 +123,9 @@
     },
     "price_buckets": {
       "dog (+150 to +299)": {
-        "hit_rate": 0.3077,
-        "n": 130,
-        "roi": -0.0415
+        "hit_rate": 0.3053,
+        "n": 131,
+        "roi": -0.0488
       },
       "fav (-299 to -150)": {
         "hit_rate": 0.6198,
@@ -133,9 +133,9 @@
         "roi": -0.0721
       },
       "heavy fav (<= -300)": {
-        "hit_rate": 0.7857,
-        "n": 56,
-        "roi": -0.0521
+        "hit_rate": 0.7895,
+        "n": 57,
+        "roi": -0.0461
       },
       "long shot (>= +300)": {
         "hit_rate": 0.1096,
@@ -169,11 +169,11 @@
         "under": 56
       },
       "NFL": {
-        "n": 56,
+        "n": 57,
         "over": 28,
-        "over_rate": 0.5,
+        "over_rate": 0.4912,
         "push": 0,
-        "under": 28
+        "under": 29
       },
       "NHL": {
         "n": 71,
@@ -198,7 +198,7 @@
       }
     }
   },
-  "generated_at": "2026-12-25T03:13:24.808Z",
+  "generated_at": "2026-12-25T11:33:21.492Z",
   "min_sample": 50,
   "picks": {
     "clv": {
@@ -220,8 +220,8 @@
     },
     "passed_games": {
       "not_selected": {
-        "favorite_won": 41,
-        "games": 66,
+        "favorite_won": 42,
+        "games": 67,
         "other": 0,
         "underdog_won": 25
       }
