@@ -198,7 +198,7 @@
       }
     }
   },
-  "generated_at": "2026-12-24T11:30:04.605Z",
+  "generated_at": "2026-12-25T03:13:24.808Z",
   "min_sample": 50,
   "picks": {
     "clv": {
@@ -210,7 +210,7 @@
     "hit_rate": 0.3293,
     "legs_graded": 167,
     "legs_push_or_void": 45,
-    "legs_total": 275,
+    "legs_total": 300,
     "linked_legs_missing_game": 0,
     "lose_conditions": [],
     "model_vs_market": {

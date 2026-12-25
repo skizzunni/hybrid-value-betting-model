@@ -51,14 +51,14 @@
   },
   "data_mode": "live",
   "errors": [],
-  "generated_at": "2026-12-24T11:30:08.889Z",
+  "generated_at": "2026-12-25T03:13:24.808Z",
   "last_evening_results_run": {
-    "at": "2026-12-24T03:28:50.215Z",
-    "et_date": "2026-12-23",
-    "graded_legs": 1,
+    "at": "2026-12-25T03:13:24.808Z",
+    "et_date": "2026-12-24",
+    "graded_legs": 0,
     "ok": true,
-    "quota_remaining": 252,
-    "resolved_games": 9
+    "quota_remaining": 198,
+    "resolved_games": 0
   },
   "last_pick_run": {
     "at": "2026-12-24T11:30:08.889Z",
@@ -77,6 +77,6 @@
     "resolved_games": 6
   },
   "last_successful_pick_run": "2026-12-24T11:30:08.889Z",
-  "last_successful_results_run": "2026-12-24T11:30:04.605Z",
+  "last_successful_results_run": "2026-12-25T03:13:24.808Z",
   "schema": 1
 }
