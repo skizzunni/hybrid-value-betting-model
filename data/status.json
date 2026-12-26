@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-25T11:33:23.636Z",
-  "et_date": "2026-12-25",
+  "checked_at": "2026-12-26T10:59:36.908Z",
+  "et_date": "2026-12-26",
   "model_version": "consensus-devig-v1",
   "legs": 25,
   "sports": [
@@ -14,7 +14,6 @@
   "cut_segments": [],
   "emphasised_segments": [
     "edge:4%+",
-    "role:underdog",
     "sport:NHL",
     "sport+role:NHL/underdog"
   ],
