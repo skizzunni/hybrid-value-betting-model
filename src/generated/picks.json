@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T10:59:36.908Z",
-  "et_date": "2026-12-26",
+  "generated_at": "2026-12-27T11:11:15.716Z",
+  "et_date": "2026-12-27",
   "mode": "live",
   "status": "ok",
   "groups": [
@@ -10,92 +10,92 @@
       "note": "Line-shopping value vs. consensus no-vig price. Not guaranteed; parlays are high variance.",
       "items": [
         {
-          "id": "2026-12-26|icehockey_nhl|20565efdaf22f0c9642cd9ff2475a188|h2h|Vancouver Canucks",
-          "title": "Vancouver Canucks @ Calgary Flames",
+          "id": "2026-12-27|icehockey_nhl|fd30e84081191d7299710432b3f7ca7b|h2h|Ottawa Senators",
+          "title": "Ottawa Senators @ New York Islanders",
           "sport": "NHL",
           "market": "Moneyline",
-          "side": "Vancouver Canucks",
-          "odds": 260,
-          "fair": 0.3487,
-          "edge": 7.09,
+          "side": "Ottawa Senators",
+          "odds": -103,
+          "fair": 0.5789,
+          "edge": 7.15,
           "confidence": "High",
           "units": 1,
           "notes": [
-            "Best price 260 at LeoVegas (SE) (implied 27.8%)",
-            "Consensus no-vig 34.9% across 29 books",
-            "underdog, long_shot, edge 4%+"
+            "Best price -103 at 1xBet (implied 50.7%)",
+            "Consensus no-vig 57.9% across 29 books",
+            "favorite, pickem, edge 4%+"
           ]
         },
         {
-          "id": "2026-12-26|icehockey_nhl|9128196a21d38371bc9caae9e2b5c446|h2h|Toronto Maple Leafs",
-          "title": "Toronto Maple Leafs @ Montréal Canadiens",
+          "id": "2026-12-27|icehockey_nhl|33001d208175dc426f1199592aa64173|h2h|Edmonton Oilers",
+          "title": "Edmonton Oilers @ Columbus Blue Jackets",
           "sport": "NHL",
           "market": "Moneyline",
-          "side": "Toronto Maple Leafs",
-          "odds": 270,
-          "fair": 0.3411,
-          "edge": 7.08,
+          "side": "Edmonton Oilers",
+          "odds": 107,
+          "fair": 0.5513,
+          "edge": 6.82,
           "confidence": "High",
           "units": 1,
           "notes": [
-            "Best price 270 at LeoVegas (SE) (implied 27.0%)",
-            "Consensus no-vig 34.1% across 29 books",
-            "underdog, long_shot, edge 4%+"
+            "Best price 107 at 1xBet (implied 48.3%)",
+            "Consensus no-vig 55.1% across 29 books",
+            "underdog, pickem, edge 4%+"
           ]
         },
         {
-          "id": "2026-12-26|americanfootball_nfl|ca8982dccb6c3ae01525800317287f02|h2h|Indianapolis Colts",
-          "title": "Cincinnati Bengals @ Indianapolis Colts",
-          "sport": "NFL",
+          "id": "2026-12-27|mma_mixed_martial_arts|086f668a953e33488ccbe3902b5d3abb|h2h|Yair Rodriguez",
+          "title": "Steve Garcia Jr. @ Yair Rodriguez",
+          "sport": "UFC",
           "market": "Moneyline",
-          "side": "Indianapolis Colts",
-          "odds": 390,
-          "fair": 0.2239,
-          "edge": 1.98,
+          "side": "Yair Rodriguez",
+          "odds": 124,
+          "fair": 0.4719,
+          "edge": 2.54,
           "confidence": "Medium",
           "units": 1,
           "notes": [
-            "Best price 390 at Matchbook (implied 20.4%)",
-            "Consensus no-vig 22.4% across 28 books",
-            "underdog, long_shot, edge 1-2%"
+            "Best price 124 at BetOnline.ag (implied 44.6%)",
+            "Consensus no-vig 47.2% across 9 books",
+            "underdog, underdog, edge 2-4%"
           ]
         },
         {
-          "id": "2026-12-26|soccer_epl|ffc65ae8ead9100f9beb4b2f1733b70f|h2h|Draw",
-          "title": "Hull City @ Sunderland",
+          "id": "2026-12-27|soccer_epl|11f8dde7b5944d106be79aee8c88f4db|h2h|Hull City",
+          "title": "Leeds United @ Hull City",
           "sport": "Soccer",
           "market": "Moneyline",
-          "side": "Draw",
-          "odds": 258,
-          "fair": 0.2992,
-          "edge": 1.98,
+          "side": "Hull City",
+          "odds": 450,
+          "fair": 0.2034,
+          "edge": 2.16,
           "confidence": "Medium",
           "units": 1,
           "notes": [
-            "Best price 258 at 1xBet (implied 27.9%)",
-            "Consensus no-vig 29.9% across 11 books",
-            "underdog, long_shot, edge 1-2%"
+            "Best price 450 at Betfair (implied 18.2%)",
+            "Consensus no-vig 20.3% across 32 books",
+            "underdog, long_shot, edge 2-4%"
           ]
         },
         {
-          "id": "2026-12-26|soccer_epl|7064340b123ba9c9621fc6e531258efa|h2h|Sunderland",
-          "title": "Sunderland @ Everton",
+          "id": "2026-12-27|soccer_epl|71ae98755d91051c7f0644ef3f811520|h2h|Tottenham Hotspur",
+          "title": "Tottenham Hotspur @ Manchester City",
           "sport": "Soccer",
           "market": "Moneyline",
-          "side": "Sunderland",
-          "odds": 390,
-          "fair": 0.2219,
-          "edge": 1.79,
+          "side": "Tottenham Hotspur",
+          "odds": 413,
+          "fair": 0.214,
+          "edge": 1.9,
           "confidence": "Medium",
           "units": 1,
           "notes": [
-            "Best price 390 at Unibet (SE) (implied 20.4%)",
-            "Consensus no-vig 22.2% across 32 books",
+            "Best price 413 at 1xBet (implied 19.5%)",
+            "Consensus no-vig 21.4% across 18 books",
             "underdog, long_shot, edge 1-2%"
           ]
         },
         {
-          "id": "2026-12-26|mma_mixed_martial_arts|041f81fb9129cc14bf131d1a4474681c|h2h|Benoit Saint-Denis",
+          "id": "2026-12-27|mma_mixed_martial_arts|041f81fb9129cc14bf131d1a4474681c|h2h|Benoit Saint-Denis",
           "title": "Benoit Saint-Denis @ Quillan Salkilld",
           "sport": "UFC",
           "market": "Moneyline",
@@ -112,228 +112,211 @@
           ]
         },
         {
-          "id": "2026-12-26|mma_mixed_martial_arts|086f668a953e33488ccbe3902b5d3abb|h2h|Steve Garcia Jr.",
-          "title": "Steve Garcia Jr. @ Yair Rodriguez",
-          "sport": "UFC",
-          "market": "Moneyline",
-          "side": "Steve Garcia Jr.",
-          "odds": -102,
-          "fair": 0.5194,
-          "edge": 1.44,
-          "confidence": "Low",
-          "units": 0.5,
-          "notes": [
-            "Best price -102 at Winamax (FR) (implied 50.5%)",
-            "Consensus no-vig 51.9% across 8 books",
-            "favorite, pickem, edge 1-2%"
-          ]
-        },
-        {
-          "id": "2026-12-26|americanfootball_nfl|8fd00347b6d77ce384d83cba814430d7|h2h|Arizona Cardinals",
-          "title": "Arizona Cardinals @ New Orleans Saints",
+          "id": "2026-12-27|americanfootball_nfl|d9a186d988a3ede2a33e504f4890fe52|h2h|Miami Dolphins",
+          "title": "Buffalo Bills @ Miami Dolphins",
           "sport": "NFL",
           "market": "Moneyline",
-          "side": "Arizona Cardinals",
-          "odds": 255,
-          "fair": 0.2961,
-          "edge": 1.44,
-          "confidence": "Low",
-          "units": 0.5,
-          "notes": [
-            "Best price 255 at Betfair (implied 28.2%)",
-            "Consensus no-vig 29.6% across 27 books",
-            "underdog, long_shot, edge 1-2%"
-          ]
-        },
-        {
-          "id": "2026-12-26|basketball_nba|ab2c8ee57af001c27ae4db05e15e3b00|h2h|Los Angeles Clippers",
-          "title": "Memphis Grizzlies @ Los Angeles Clippers",
-          "sport": "NBA",
-          "market": "Moneyline",
-          "side": "Los Angeles Clippers",
-          "odds": 310,
-          "fair": 0.2573,
-          "edge": 1.34,
-          "confidence": "Low",
-          "units": 0.5,
-          "notes": [
-            "Best price 310 at Matchbook (implied 24.4%)",
-            "Consensus no-vig 25.7% across 30 books",
-            "underdog, long_shot, edge 1-2%"
-          ]
-        },
-        {
-          "id": "2026-12-26|basketball_nba|9309de3312832381732f0c61d63dbf50|h2h|Charlotte Hornets",
-          "title": "Charlotte Hornets @ Atlanta Hawks",
-          "sport": "NBA",
-          "market": "Moneyline",
-          "side": "Charlotte Hornets",
-          "odds": 192,
-          "fair": 0.3543,
-          "edge": 1.18,
-          "confidence": "Low",
-          "units": 0.5,
-          "notes": [
-            "Best price 192 at Betfair (implied 34.3%)",
-            "Consensus no-vig 35.4% across 30 books",
-            "underdog, underdog, edge 1-2%"
-          ]
-        },
-        {
-          "id": "2026-12-26|icehockey_nhl|5f1cdbe314b89155d9de7d41a4d30e41|h2h|San Jose Sharks",
-          "title": "Vegas Golden Knights @ San Jose Sharks",
-          "sport": "NHL",
-          "market": "Moneyline",
-          "side": "San Jose Sharks",
-          "odds": 240,
-          "fair": 0.3625,
-          "edge": 6.84,
-          "confidence": "High",
-          "units": 1,
-          "notes": [
-            "Best price 240 at LeoVegas (SE) (implied 29.4%)",
-            "Consensus no-vig 36.3% across 29 books",
-            "underdog, underdog, edge 4%+"
-          ]
-        },
-        {
-          "id": "2026-12-26|icehockey_nhl|62a4b244f1e462dd282a30f5a2bf255d|h2h|Nashville Predators",
-          "title": "Detroit Red Wings @ Nashville Predators",
-          "sport": "NHL",
-          "market": "Moneyline",
-          "side": "Nashville Predators",
-          "odds": 120,
-          "fair": 0.5203,
-          "edge": 6.58,
-          "confidence": "High",
-          "units": 1,
-          "notes": [
-            "Best price 120 at 1xBet (implied 45.5%)",
-            "Consensus no-vig 52.0% across 29 books",
-            "underdog, underdog, edge 4%+"
-          ]
-        },
-        {
-          "id": "2026-12-26|icehockey_nhl|4c52cf54dd18d7bfcf78e8a1dcab9f3f|h2h|Washington Capitals",
-          "title": "Columbus Blue Jackets @ Washington Capitals",
-          "sport": "NHL",
-          "market": "Moneyline",
-          "side": "Washington Capitals",
-          "odds": -110,
-          "fair": 0.5879,
-          "edge": 6.41,
-          "confidence": "High",
-          "units": 1,
-          "notes": [
-            "Best price -110 at 1xBet (implied 52.4%)",
-            "Consensus no-vig 58.8% across 29 books",
-            "favorite, pickem, edge 4%+"
-          ]
-        },
-        {
-          "id": "2026-12-26|icehockey_nhl|a8e5bf71e712f21d9f3973c9c69023aa|h2h|Florida Panthers",
-          "title": "Tampa Bay Lightning @ Florida Panthers",
-          "sport": "NHL",
-          "market": "Moneyline",
-          "side": "Florida Panthers",
-          "odds": 137,
-          "fair": 0.4828,
-          "edge": 6.09,
-          "confidence": "High",
-          "units": 1,
-          "notes": [
-            "Best price 137 at 1xBet (implied 42.2%)",
-            "Consensus no-vig 48.3% across 29 books",
-            "underdog, underdog, edge 4%+"
-          ]
-        },
-        {
-          "id": "2026-12-26|icehockey_nhl|93c0f4b947b1a354841affcf8e99b8ae|h2h|Boston Bruins",
-          "title": "New York Islanders @ Boston Bruins",
-          "sport": "NHL",
-          "market": "Moneyline",
-          "side": "Boston Bruins",
-          "odds": 127,
-          "fair": 0.5013,
-          "edge": 6.08,
-          "confidence": "High",
-          "units": 1,
-          "notes": [
-            "Best price 127 at 1xBet (implied 44.0%)",
-            "Consensus no-vig 50.1% across 29 books",
-            "underdog, underdog, edge 4%+"
-          ]
-        },
-        {
-          "id": "2026-12-26|icehockey_nhl|7188f7b47ab2edcafc4395f30da31e56|h2h|Minnesota Wild",
-          "title": "Winnipeg Jets @ Minnesota Wild",
-          "sport": "NHL",
-          "market": "Moneyline",
-          "side": "Minnesota Wild",
-          "odds": -116,
-          "fair": 0.5973,
-          "edge": 6.02,
-          "confidence": "High",
-          "units": 1,
-          "notes": [
-            "Best price -116 at 1xBet (implied 53.7%)",
-            "Consensus no-vig 59.7% across 29 books",
-            "favorite, pickem, edge 4%+"
-          ]
-        },
-        {
-          "id": "2026-12-26|icehockey_nhl|cc30631327306a79d55eefb6e8533254|h2h|Los Angeles Kings",
-          "title": "Utah Mammoth @ Los Angeles Kings",
-          "sport": "NHL",
-          "market": "Moneyline",
-          "side": "Los Angeles Kings",
-          "odds": 168,
-          "fair": 0.432,
-          "edge": 5.88,
-          "confidence": "High",
-          "units": 1,
-          "notes": [
-            "Best price 168 at 1xBet (implied 37.3%)",
-            "Consensus no-vig 43.2% across 29 books",
-            "underdog, underdog, edge 4%+"
-          ]
-        },
-        {
-          "id": "2026-12-26|icehockey_nhl|70b95f3850ff4ba8618fb4864097e523|h2h|Buffalo Sabres",
-          "title": "New Jersey Devils @ Buffalo Sabres",
-          "sport": "NHL",
-          "market": "Moneyline",
-          "side": "Buffalo Sabres",
-          "odds": 195,
-          "fair": 0.3967,
-          "edge": 5.77,
-          "confidence": "High",
-          "units": 1,
-          "notes": [
-            "Best price 195 at LeoVegas (SE) (implied 33.9%)",
-            "Consensus no-vig 39.7% across 29 books",
-            "underdog, underdog, edge 4%+"
-          ]
-        },
-        {
-          "id": "2026-12-26|soccer_epl|66cb0f1b125af7ca4659af3183762b24|h2h|Crystal Palace",
-          "title": "Arsenal @ Crystal Palace",
-          "sport": "Soccer",
-          "market": "Moneyline",
-          "side": "Crystal Palace",
-          "odds": 800,
-          "fair": 0.1264,
-          "edge": 1.53,
+          "side": "Miami Dolphins",
+          "odds": 980,
+          "fair": 0.1076,
+          "edge": 1.5,
           "confidence": "Medium",
           "units": 1,
           "notes": [
-            "Best price 800 at Unibet (NL) (implied 11.1%)",
-            "Consensus no-vig 12.6% across 32 books",
+            "Best price 980 at FanDuel (implied 9.3%)",
+            "Consensus no-vig 10.8% across 16 books",
             "underdog, long_shot, edge 1-2%"
           ]
         },
         {
-          "id": "2026-12-26|mma_mixed_martial_arts|ae2d8dbd5af0e0cb50bad15082c50b71|h2h|Manel Kape",
+          "id": "2026-12-27|basketball_nba|1d08c42d1c7e9e05aa7999caa59e843d|h2h|Oklahoma City Thunder",
+          "title": "Oklahoma City Thunder @ Houston Rockets",
+          "sport": "NBA",
+          "market": "Moneyline",
+          "side": "Oklahoma City Thunder",
+          "odds": 860,
+          "fair": 0.119,
+          "edge": 1.48,
+          "confidence": "Low",
+          "units": 0.5,
+          "notes": [
+            "Best price 860 at Matchbook (implied 10.4%)",
+            "Consensus no-vig 11.9% across 31 books",
+            "underdog, long_shot, edge 1-2%"
+          ]
+        },
+        {
+          "id": "2026-12-27|americanfootball_nfl|c96a3e9e40569b4ed5a546dff131c61d|h2h|Washington Commanders",
+          "title": "Washington Commanders @ Jacksonville Jaguars",
+          "sport": "NFL",
+          "market": "Moneyline",
+          "side": "Washington Commanders",
+          "odds": 350,
+          "fair": 0.2357,
+          "edge": 1.35,
+          "confidence": "Low",
+          "units": 0.5,
+          "notes": [
+            "Best price 350 at Unibet (NL) (implied 22.2%)",
+            "Consensus no-vig 23.6% across 17 books",
+            "underdog, long_shot, edge 1-2%"
+          ]
+        },
+        {
+          "id": "2026-12-27|basketball_nba|169054107e05e46cd457492d878e90fe|h2h|Indiana Pacers",
+          "title": "Indiana Pacers @ Denver Nuggets",
+          "sport": "NBA",
+          "market": "Moneyline",
+          "side": "Indiana Pacers",
+          "odds": 360,
+          "fair": 0.2286,
+          "edge": 1.12,
+          "confidence": "Low",
+          "units": 0.5,
+          "notes": [
+            "Best price 360 at FanDuel (implied 21.7%)",
+            "Consensus no-vig 22.9% across 31 books",
+            "underdog, long_shot, edge 1-2%"
+          ]
+        },
+        {
+          "id": "2026-12-27|icehockey_nhl|355849e1e3a022cc75735a884a18499e|h2h|St Louis Blues",
+          "title": "New York Rangers @ St Louis Blues",
+          "sport": "NHL",
+          "market": "Moneyline",
+          "side": "St Louis Blues",
+          "odds": 135,
+          "fair": 0.4919,
+          "edge": 6.63,
+          "confidence": "High",
+          "units": 1,
+          "notes": [
+            "Best price 135 at Unibet (SE) (implied 42.5%)",
+            "Consensus no-vig 49.2% across 30 books",
+            "underdog, underdog, edge 4%+"
+          ]
+        },
+        {
+          "id": "2026-12-27|icehockey_nhl|903eac20c92f817eacf35a864df3740e|h2h|Colorado Avalanche",
+          "title": "Colorado Avalanche @ Anaheim Ducks",
+          "sport": "NHL",
+          "market": "Moneyline",
+          "side": "Colorado Avalanche",
+          "odds": -103,
+          "fair": 0.572,
+          "edge": 6.46,
+          "confidence": "High",
+          "units": 1,
+          "notes": [
+            "Best price -103 at 1xBet (implied 50.7%)",
+            "Consensus no-vig 57.2% across 30 books",
+            "favorite, pickem, edge 4%+"
+          ]
+        },
+        {
+          "id": "2026-12-27|icehockey_nhl|bb2c0783274699f4f7bed41279165089|h2h|Dallas Stars",
+          "title": "Dallas Stars @ Montréal Canadiens",
+          "sport": "NHL",
+          "market": "Moneyline",
+          "side": "Dallas Stars",
+          "odds": 152,
+          "fair": 0.4615,
+          "edge": 6.46,
+          "confidence": "High",
+          "units": 1,
+          "notes": [
+            "Best price 152 at 1xBet (implied 39.7%)",
+            "Consensus no-vig 46.2% across 29 books",
+            "underdog, underdog, edge 4%+"
+          ]
+        },
+        {
+          "id": "2026-12-27|icehockey_nhl|1e8d56ec5f70293f01479836b0851ced|h2h|Philadelphia Flyers",
+          "title": "Philadelphia Flyers @ Chicago Blackhawks",
+          "sport": "NHL",
+          "market": "Moneyline",
+          "side": "Philadelphia Flyers",
+          "odds": 111,
+          "fair": 0.5346,
+          "edge": 6.07,
+          "confidence": "High",
+          "units": 1,
+          "notes": [
+            "Best price 111 at 1xBet (implied 47.4%)",
+            "Consensus no-vig 53.5% across 30 books",
+            "underdog, pickem, edge 4%+"
+          ]
+        },
+        {
+          "id": "2026-12-27|icehockey_nhl|183d00f3b95fd677662f3e82848834a2|h2h|New Jersey Devils",
+          "title": "Boston Bruins @ New Jersey Devils",
+          "sport": "NHL",
+          "market": "Moneyline",
+          "side": "New Jersey Devils",
+          "odds": -113,
+          "fair": 0.5909,
+          "edge": 6.04,
+          "confidence": "High",
+          "units": 1,
+          "notes": [
+            "Best price -113 at 1xBet (implied 53.0%)",
+            "Consensus no-vig 59.1% across 29 books",
+            "favorite, pickem, edge 4%+"
+          ]
+        },
+        {
+          "id": "2026-12-27|soccer_epl|dd26c58d8d16d61459d2f466db206ed5|h2h|Fulham",
+          "title": "Arsenal @ Fulham",
+          "sport": "Soccer",
+          "market": "Moneyline",
+          "side": "Fulham",
+          "odds": 640,
+          "fair": 0.1516,
+          "edge": 1.65,
+          "confidence": "Medium",
+          "units": 1,
+          "notes": [
+            "Best price 640 at Betfair (implied 13.5%)",
+            "Consensus no-vig 15.2% across 29 books",
+            "underdog, long_shot, edge 1-2%"
+          ]
+        },
+        {
+          "id": "2026-12-27|soccer_epl|b8a1f873d3951ef7d81eac51e422e5e3|h2h|Ipswich Town",
+          "title": "Ipswich Town @ Arsenal",
+          "sport": "Soccer",
+          "market": "Moneyline",
+          "side": "Ipswich Town",
+          "odds": 1600,
+          "fair": 0.0731,
+          "edge": 1.43,
+          "confidence": "Low",
+          "units": 0.5,
+          "notes": [
+            "Best price 1600 at 1xBet (implied 5.9%)",
+            "Consensus no-vig 7.3% across 22 books",
+            "underdog, long_shot, edge 1-2%"
+          ]
+        },
+        {
+          "id": "2026-12-27|soccer_epl|59173e89b34c91bdb63264dfe7bc8d44|h2h|Coventry City",
+          "title": "Brentford @ Coventry City",
+          "sport": "Soccer",
+          "market": "Moneyline",
+          "side": "Coventry City",
+          "odds": 326,
+          "fair": 0.247,
+          "edge": 1.23,
+          "confidence": "Low",
+          "units": 0.5,
+          "notes": [
+            "Best price 326 at 1xBet (implied 23.5%)",
+            "Consensus no-vig 24.7% across 30 books",
+            "underdog, long_shot, edge 1-2%"
+          ]
+        },
+        {
+          "id": "2026-12-27|mma_mixed_martial_arts|ae2d8dbd5af0e0cb50bad15082c50b71|h2h|Manel Kape",
           "title": "Manel Kape @ Joshua Van",
           "sport": "UFC",
           "market": "Moneyline",
@@ -350,24 +333,41 @@
           ]
         },
         {
-          "id": "2026-12-26|americanfootball_nfl|d9a186d988a3ede2a33e504f4890fe52|h2h|Miami Dolphins",
-          "title": "Buffalo Bills @ Miami Dolphins",
+          "id": "2026-12-27|americanfootball_nfl|b009f04b4f61b264a5163157c3439dc1|h2h|Seattle Seahawks",
+          "title": "Seattle Seahawks @ Carolina Panthers",
           "sport": "NFL",
           "market": "Moneyline",
-          "side": "Miami Dolphins",
-          "odds": 980,
-          "fair": 0.1028,
-          "edge": 1.02,
+          "side": "Seattle Seahawks",
+          "odds": -162,
+          "fair": 0.6286,
+          "edge": 1.03,
           "confidence": "Low",
           "units": 0.5,
           "notes": [
-            "Best price 980 at FanDuel (implied 9.3%)",
-            "Consensus no-vig 10.3% across 10 books",
-            "underdog, long_shot, edge 1-2%"
+            "Best price -162 at Marathon Bet (implied 61.8%)",
+            "Consensus no-vig 62.9% across 15 books",
+            "favorite, favorite, edge 1-2%"
           ]
         },
         {
-          "id": "2026-12-26|americanfootball_nfl|e7820b1226edbb1ef1fddce6b20f963d|h2h|Philadelphia Eagles",
+          "id": "2026-12-27|soccer_epl|0adfaae378e6b3c226a470a9b771409e|h2h|Coventry City",
+          "title": "Coventry City @ Liverpool",
+          "sport": "Soccer",
+          "market": "Moneyline",
+          "side": "Coventry City",
+          "odds": 950,
+          "fair": 0.1051,
+          "edge": 0.99,
+          "confidence": "Low",
+          "units": 0.5,
+          "notes": [
+            "Best price 950 at Unibet (SE) (implied 9.5%)",
+            "Consensus no-vig 10.5% across 22 books",
+            "underdog, long_shot, edge 0.5-1%"
+          ]
+        },
+        {
+          "id": "2026-12-27|americanfootball_nfl|e7820b1226edbb1ef1fddce6b20f963d|h2h|Philadelphia Eagles",
           "title": "Philadelphia Eagles @ San Francisco 49ers",
           "sport": "NFL",
           "market": "Moneyline",
@@ -379,58 +379,58 @@
           "units": 0.5,
           "notes": [
             "Best price 980 at FanDuel (implied 9.3%)",
-            "Consensus no-vig 10.2% across 12 books",
+            "Consensus no-vig 10.2% across 13 books",
             "underdog, long_shot, edge 0.5-1%"
           ]
         },
         {
-          "id": "2026-12-26|soccer_epl|59173e89b34c91bdb63264dfe7bc8d44|h2h|Coventry City",
-          "title": "Brentford @ Coventry City",
+          "id": "2026-12-27|soccer_epl|65fb374c9824e5fc73c075002d5bf2d9|h2h|Crystal Palace",
+          "title": "Crystal Palace @ Brentford",
           "sport": "Soccer",
           "market": "Moneyline",
-          "side": "Coventry City",
-          "odds": 326,
-          "fair": 0.2445,
+          "side": "Crystal Palace",
+          "odds": 459,
+          "fair": 0.1887,
           "edge": 0.98,
           "confidence": "Low",
           "units": 0.5,
           "notes": [
-            "Best price 326 at 1xBet (implied 23.5%)",
-            "Consensus no-vig 24.4% across 28 books",
+            "Best price 459 at 1xBet (implied 17.9%)",
+            "Consensus no-vig 18.9% across 22 books",
             "underdog, long_shot, edge 0.5-1%"
           ]
         },
         {
-          "id": "2026-12-26|soccer_epl|ea74062cacb8d0c5b9267b578f2c63db|h2h|Newcastle United",
-          "title": "Manchester City @ Newcastle United",
+          "id": "2026-12-27|soccer_epl|66cb0f1b125af7ca4659af3183762b24|h2h|Crystal Palace",
+          "title": "Arsenal @ Crystal Palace",
           "sport": "Soccer",
           "market": "Moneyline",
-          "side": "Newcastle United",
-          "odds": 278,
-          "fair": 0.2738,
-          "edge": 0.93,
+          "side": "Crystal Palace",
+          "odds": 800,
+          "fair": 0.1207,
+          "edge": 0.96,
           "confidence": "Low",
           "units": 0.5,
           "notes": [
-            "Best price 278 at 1xBet (implied 26.5%)",
-            "Consensus no-vig 27.4% across 32 books",
+            "Best price 800 at Unibet (NL) (implied 11.1%)",
+            "Consensus no-vig 12.1% across 32 books",
             "underdog, long_shot, edge 0.5-1%"
           ]
         },
         {
-          "id": "2026-12-26|soccer_epl|680ffa7384c1137e4ff2049506e55af2|h2h|Hull City",
-          "title": "Liverpool @ Hull City",
-          "sport": "Soccer",
+          "id": "2026-12-27|basketball_nba|0bc6f06ce733090aebc162502efa0d7d|h2h|Brooklyn Nets",
+          "title": "Brooklyn Nets @ New York Knicks",
+          "sport": "NBA",
           "market": "Moneyline",
-          "side": "Hull City",
-          "odds": 560,
-          "fair": 0.16,
-          "edge": 0.84,
+          "side": "Brooklyn Nets",
+          "odds": 430,
+          "fair": 0.1977,
+          "edge": 0.9,
           "confidence": "Low",
           "units": 0.5,
           "notes": [
-            "Best price 560 at Betfair (implied 15.2%)",
-            "Consensus no-vig 16.0% across 32 books",
+            "Best price 430 at Bovada (implied 18.9%)",
+            "Consensus no-vig 19.8% across 30 books",
             "underdog, long_shot, edge 0.5-1%"
           ]
         }

@@ -8,50 +8,50 @@
         "unresolved": 0
       },
       "NBA": {
-        "resolved": 126,
+        "resolved": 129,
         "stale": 0,
-        "tracked": 129,
-        "unresolved": 3
+        "tracked": 141,
+        "unresolved": 12
       },
       "NFL": {
-        "resolved": 90,
+        "resolved": 91,
         "stale": 0,
         "tracked": 117,
-        "unresolved": 27
+        "unresolved": 26
       },
       "NHL": {
-        "resolved": 77,
+        "resolved": 85,
         "stale": 0,
-        "tracked": 85,
-        "unresolved": 8
+        "tracked": 92,
+        "unresolved": 7
       },
       "Soccer": {
         "resolved": 70,
         "stale": 0,
-        "tracked": 84,
-        "unresolved": 14
+        "tracked": 93,
+        "unresolved": 23
       },
       "UFC": {
         "resolved": 94,
         "stale": 0,
-        "tracked": 132,
-        "unresolved": 38
+        "tracked": 138,
+        "unresolved": 44
       }
     },
     "legs": {
-      "pending": 94,
-      "total": 350
+      "pending": 86,
+      "total": 375
     },
     "overall": {
-      "resolved": 461,
+      "resolved": 473,
       "stale": 0,
-      "tracked": 551,
-      "unresolved": 90
+      "tracked": 585,
+      "unresolved": 112
     }
   },
   "data_mode": "live",
   "errors": [],
-  "generated_at": "2026-12-27T02:40:26.833Z",
+  "generated_at": "2026-12-27T11:11:16.590Z",
   "last_evening_results_run": {
     "at": "2026-12-27T02:40:26.833Z",
     "et_date": "2026-12-26",
@@ -61,22 +61,22 @@
     "resolved_games": 16
   },
   "last_pick_run": {
-    "at": "2026-12-26T10:59:38.178Z",
-    "et_date": "2026-12-26",
+    "at": "2026-12-27T11:11:16.590Z",
+    "et_date": "2026-12-27",
     "legs": 25,
     "new_legs": 25,
     "ok": true,
-    "passed_games": 12
+    "passed_games": 20
   },
   "last_results_run": {
-    "at": "2026-12-26T10:59:33.464Z",
-    "et_date": "2026-12-26",
-    "graded_legs": 6,
+    "at": "2026-12-27T11:11:12.444Z",
+    "et_date": "2026-12-27",
+    "graded_legs": 33,
     "ok": true,
-    "quota_remaining": 138,
-    "resolved_games": 3
+    "quota_remaining": 72,
+    "resolved_games": 12
   },
-  "last_successful_pick_run": "2026-12-26T10:59:38.178Z",
-  "last_successful_results_run": "2026-12-27T02:40:26.833Z",
+  "last_successful_pick_run": "2026-12-27T11:11:16.590Z",
+  "last_successful_results_run": "2026-12-27T11:11:12.444Z",
   "schema": 1
 }
