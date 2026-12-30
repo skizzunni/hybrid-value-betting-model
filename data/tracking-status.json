@@ -26,10 +26,10 @@
         "unresolved": 0
       },
       "Soccer": {
-        "resolved": 73,
+        "resolved": 76,
         "stale": 0,
         "tracked": 93,
-        "unresolved": 20
+        "unresolved": 17
       },
       "UFC": {
         "resolved": 94,
@@ -39,30 +39,27 @@
       }
     },
     "legs": {
-      "pending": 62,
+      "pending": 58,
       "total": 375
     },
     "overall": {
-      "resolved": 505,
+      "resolved": 508,
       "stale": 0,
       "tracked": 585,
-      "unresolved": 80
+      "unresolved": 77
     }
   },
   "data_mode": "live",
   "errors": [
     {
-      "message": "odds fetch failed: NBA: odds basketball_nba failed: 401 Unauthorized (quota/plan/auth problem: check ODDS_API_KEY and that the plan includes this endpoint); MLB: odds baseball_mlb failed: 401 Unauthorized (quota/plan/auth problem: check ODDS_API_KEY and that the plan includes this endpoint); NHL: odds icehockey_nhl failed: 401 Unauthorized (quota/plan/auth problem: check ODDS_API_KEY and that the plan includes this endpoint); Soccer: odds soccer_epl failed: 401 Unauthorized (quota/plan/auth problem: check ODDS_API_KEY and that the plan includes this endpoint); UFC: odds mma_mixed_martial_arts failed: 401 Unauthorized (quota/plan/auth problem: check ODDS_API_KEY and that the plan includes this endpoint)"
+      "message": "scores failed for UFC (odds-api): scores mma_mixed_martial_arts failed: 401 Unauthorized (quota/plan/auth problem: check ODDS_API_KEY and that the plan includes this endpoint) | 4 game(s) still unresolved >8h after start"
     }
   ],
-  "generated_at": "2026-12-29T12:35:57.988Z",
+  "generated_at": "2026-12-30T03:34:29.780Z",
   "last_evening_results_run": {
-    "at": "2026-12-29T04:43:27.264Z",
-    "et_date": "2026-12-28",
-    "graded_legs": 3,
-    "ok": true,
-    "quota_remaining": 8,
-    "resolved_games": 7
+    "at": "2026-12-30T03:34:29.780Z",
+    "et_date": "2026-12-29",
+    "ok": false
   },
   "last_pick_run": {
     "at": "2026-12-27T11:11:16.590Z",
