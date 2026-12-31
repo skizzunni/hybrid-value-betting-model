@@ -52,13 +52,13 @@
   "data_mode": "live",
   "errors": [
     {
-      "message": "scores failed for UFC (odds-api): scores mma_mixed_martial_arts failed: 401 Unauthorized (quota/plan/auth problem: check ODDS_API_KEY and that the plan includes this endpoint) | 4 game(s) still unresolved >8h after start"
+      "message": "scores failed for Soccer (odds-api): scores soccer_epl failed: 401 Unauthorized (quota/plan/auth problem: check ODDS_API_KEY and that the plan includes this endpoint) | scores failed for Soccer (espn): ESPN Soccer 20261229-20261231 failed: 400 Bad Request | scores failed for UFC (odds-api): scores mma_mixed_martial_arts failed: 401 Unauthorized (quota/plan/auth problem: check ODDS_API_KEY and that the plan includes this endpoint) | 11 game(s) still unresolved >8h after start"
     }
   ],
-  "generated_at": "2026-12-30T11:54:33.178Z",
+  "generated_at": "2026-12-31T03:44:40.098Z",
   "last_evening_results_run": {
-    "at": "2026-12-30T03:34:29.780Z",
-    "et_date": "2026-12-29",
+    "at": "2026-12-31T03:44:40.098Z",
+    "et_date": "2026-12-30",
     "ok": false
   },
   "last_pick_run": {
