@@ -14,10 +14,10 @@
         "unresolved": 0
       },
       "NFL": {
-        "resolved": 101,
+        "resolved": 102,
         "stale": 0,
         "tracked": 117,
-        "unresolved": 16
+        "unresolved": 15
       },
       "NHL": {
         "resolved": 92,
@@ -43,19 +43,19 @@
       "total": 375
     },
     "overall": {
-      "resolved": 515,
+      "resolved": 516,
       "stale": 4,
       "tracked": 585,
-      "unresolved": 70
+      "unresolved": 69
     }
   },
   "data_mode": "live",
   "errors": [
     {
-      "message": "8 game(s) still unresolved >8h after start"
+      "message": "14 game(s) still unresolved >8h after start"
     }
   ],
-  "generated_at": "2027-01-01T03:51:40.590Z",
+  "generated_at": "2027-01-01T12:51:06.396Z",
   "last_evening_results_run": {
     "at": "2027-01-01T03:51:40.590Z",
     "et_date": "2026-12-31",
@@ -70,8 +70,8 @@
     "passed_games": 20
   },
   "last_results_run": {
-    "at": "2026-12-31T12:22:04.650Z",
-    "et_date": "2026-12-31",
+    "at": "2027-01-01T12:51:06.396Z",
+    "et_date": "2027-01-01",
     "ok": false
   },
   "last_successful_pick_run": "2026-12-27T11:11:16.590Z",
