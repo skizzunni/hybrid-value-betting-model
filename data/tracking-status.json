@@ -26,39 +26,39 @@
         "unresolved": 0
       },
       "Soccer": {
-        "resolved": 76,
+        "resolved": 83,
         "stale": 0,
         "tracked": 93,
-        "unresolved": 17
+        "unresolved": 10
       },
       "UFC": {
         "resolved": 94,
-        "stale": 0,
+        "stale": 4,
         "tracked": 138,
         "unresolved": 44
       }
     },
     "legs": {
-      "pending": 58,
+      "pending": 46,
       "total": 375
     },
     "overall": {
-      "resolved": 508,
-      "stale": 0,
+      "resolved": 515,
+      "stale": 4,
       "tracked": 585,
-      "unresolved": 77
+      "unresolved": 70
     }
   },
   "data_mode": "live",
   "errors": [
     {
-      "message": "scores failed for Soccer (odds-api): scores soccer_epl failed: 401 Unauthorized (quota/plan/auth problem: check ODDS_API_KEY and that the plan includes this endpoint) | scores failed for Soccer (espn): ESPN Soccer 20261229-20261231 failed: 400 Bad Request | scores failed for UFC (odds-api): scores mma_mixed_martial_arts failed: 401 Unauthorized (quota/plan/auth problem: check ODDS_API_KEY and that the plan includes this endpoint) | 13 game(s) still unresolved >8h after start"
+      "message": "8 game(s) still unresolved >8h after start"
     }
   ],
-  "generated_at": "2026-12-31T12:22:04.650Z",
+  "generated_at": "2027-01-01T03:51:40.590Z",
   "last_evening_results_run": {
-    "at": "2026-12-31T03:44:40.098Z",
-    "et_date": "2026-12-30",
+    "at": "2027-01-01T03:51:40.590Z",
+    "et_date": "2026-12-31",
     "ok": false
   },
   "last_pick_run": {
