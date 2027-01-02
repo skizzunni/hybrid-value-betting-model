@@ -26,14 +26,14 @@
         "unresolved": 0
       },
       "Soccer": {
-        "resolved": 83,
+        "resolved": 84,
         "stale": 0,
         "tracked": 93,
-        "unresolved": 10
+        "unresolved": 9
       },
       "UFC": {
         "resolved": 94,
-        "stale": 4,
+        "stale": 6,
         "tracked": 138,
         "unresolved": 44
       }
@@ -43,10 +43,10 @@
       "total": 375
     },
     "overall": {
-      "resolved": 516,
-      "stale": 4,
+      "resolved": 517,
+      "stale": 6,
       "tracked": 585,
-      "unresolved": 69
+      "unresolved": 68
     }
   },
   "data_mode": "live",
@@ -55,10 +55,10 @@
       "message": "14 game(s) still unresolved >8h after start"
     }
   ],
-  "generated_at": "2027-01-01T12:51:06.396Z",
+  "generated_at": "2027-01-02T03:32:31.603Z",
   "last_evening_results_run": {
-    "at": "2027-01-01T03:51:40.590Z",
-    "et_date": "2026-12-31",
+    "at": "2027-01-02T03:32:31.603Z",
+    "et_date": "2027-01-01",
     "ok": false
   },
   "last_pick_run": {
