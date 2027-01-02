@@ -39,7 +39,7 @@
       "UFC": {
         "pct_resolved": 0.6812,
         "resolved": 94,
-        "stale": 6,
+        "stale": 7,
         "tracked": 138,
         "unresolved": 44
       }
@@ -47,7 +47,7 @@
     "overall": {
       "pct_resolved": 0.8838,
       "resolved": 517,
-      "stale": 6,
+      "stale": 7,
       "tracked": 585,
       "unresolved": 68
     }
@@ -198,7 +198,7 @@
       }
     }
   },
-  "generated_at": "2027-01-02T03:32:31.603Z",
+  "generated_at": "2027-01-02T11:30:58.493Z",
   "min_sample": 50,
   "picks": {
     "clv": {
